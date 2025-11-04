@@ -18,7 +18,7 @@ export default function ParidhiPortfolio(){
           Software Engineer | Full-Stack Developer | IoT & AI Enthusiast
         </p>
         <div className="mt-6 flex items-center justify-center gap-3 flex-wrap">
-          <Button asChild href="mailto:nagoriparidhi55@gmail.com">Email Me</Button>
+          <Button asChild href="https://mail.google.com/mail/?view=cm&to=nagoriparidhi55@gmail.com" target="_blank">Email Me</Button>
           <Button asChild variant="outline" href="https://linkedin.com/in/paridhi-nagori-a67789282">LinkedIn</Button>
           <Button asChild variant="outline" href="https://github.com/paridhi43">GitHub</Button>
         </div>
